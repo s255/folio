@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Folio
+Comment=A day's booklet on one sheet
+Name[de]=Folio
+Comment[de]=Ein Heft für den Tag, auf einem Blatt
+Name[da]=Folio
+Comment[da]=Dagens hæfte på ét ark
+Exec=folio
+Icon=folio
+Terminal=false
+Categories=Office;Utility;
+StartupWMClass=folio
